@@ -10,7 +10,7 @@ Part list:
 -SN65HDV230/SN65HDV233 (teensy3.2 pin 3 and 4 (rx/tx can port))                                                                                                    
 
 
-![](https://raw.githubusercontent.com/JuWorkshop/AntBms-to-Ve.Can-Victron-Venus/main/images/0_Teensy3%2C2_vecan_sch.png)
+![](https://raw.githubusercontent.com/JuWorkshop/AntBms-to-Ve.Can-Victron-Venus/main/images/0_Teensy3%2C2_vecan_sch_rect.png)
 
 
 

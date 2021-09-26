@@ -9,10 +9,7 @@ Part list:
 -120 Ohm 1/2w CAN bus terminator                                                                                                   
 -SN65HDV230/SN65HDV233 (teensy3.2 pin 3 and 4 (rx/tx can port))                                                                                                    
 
-
-![](https://raw.githubusercontent.com/JuWorkshop/AntBms-to-Ve.Can-Victron-Venus/main/images/0_Teensy3%2C2_vecan_sch_rect.png)
-
-
+![](https://github.com/JuWorkshop/AntBms-to-Ve.Can-Victron-Venus/blob/main/images/0_Teensy3%2C2_vecan_sch_rect.png)
 
 
 
